@@ -47,16 +47,17 @@ The focus is:
 
 ## 🧱 Planned Games
 
-| Game | Description |
-|---|---|
-| 🧱 Tetris | Rotate blocks and clear lines |
-| 🐍 Snake | Eat food and grow without colliding |
-| 🚗 Racing | Dodge incoming cars and obstacles |
-| 💣 Tank Battle | Move and shoot enemy tanks |
-| 🚀 Space Shooter | Shoot enemies descending from above |
-| 👾 Invaders | Retro alien invasion gameplay |
-| ⚫ Arkanoid | Bounce ball and destroy blocks |
-| 🧍 Frogger-like | Avoid obstacles while crossing lanes |
+| Game                          | Description                                       | Difficulty    |
+| ----------------------------- | ------------------------------------------------- | ------------- |
+| 🧱 **Tetris / Brick Game**    | Rotate blocks and clear completed lines.          | 🟩 Easy        |
+| 🐍 **Snake**                  | Move the snake, eat food, and grow without crash. | 🟩 Easy        |
+| 🚗 **Racing / Car Dodge**     | Avoid incoming obstacles and traffic.             | 🟨 Medium      |
+| 💣 **Tank Battle**            | Move a tank and shoot enemy blocks.               | 🟨 Medium      |
+| 🚀 **Space Shooter**          | Spaceship shooting descending enemies.            | 🟨 Medium      |
+| ⚫ **Bounce Ball / Arkanoid** | Bounce the ball and destroy blocks.               | 🟨 Medium      |
+| 👾 **Invaders**               | Space Invaders-style vertical shooter.            | 🟨 Medium      |
+| 🧗 **Climber / Jumper**       | Climb platforms without falling.                  | 🟧 Medium-Hard |
+| 🧍 **Frogger-like**           | Cross obstacles moving across lanes.              | 🟧 Medium-Hard |
 
 ---
 
